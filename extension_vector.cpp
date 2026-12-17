@@ -1,10 +1,19 @@
+// 自习室计费单 —— 拓展 A · vector
+// 把记录容器改成 std::vector<StudySession>：
+//   1) 用 push_back 放入原 3 条记录，再 push_back 增加第 4 条记录；
+//   2) 所有新增完成之后，才用 findById 查找并取得元素地址；
+//   3) 显示全部记录并统计已结束数量、使用中数量、总费用。
+
 #include "StudySession.h"
+
 #include <iostream>
 #include <string>
 #include <vector>
 
 int main() {
+    std::cout << "============================================================\n";
     std::cout << "        拓展 A · vector<StudySession> 容器\n";
+    std::cout << "============================================================\n";
 
     std::vector<StudySession> records;
 
